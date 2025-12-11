@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nana's Hannover Run</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f0f0f0;
+            font-family: Arial, sans-serif;
+            overflow: hidden; /* Spriječava scrollanje stranice kad skačeš */
+
+            background-image: url('img/hannover.jpg'); /* Tvoja slika */
+            background-size: cover;       /* Raširi sliku preko cijelog ekrana */
+            background-position: center;  /* Centriraj sliku */
+            background-repeat: no-repeat; /* Nemoj ponavljati sliku */
+        }
+        canvas {
+            border: 2px solid #333;
+            background-color: #fff;
+            display: block;
+        }
+        #instructions {
+            position: absolute;
+            top: 20px;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="instructions">Pritisni SPACE ili klikni za skok</div>
+    <canvas id="gameCanvas" width="800" height="400"></canvas>
+
+    <script src="game.js"></script>
+</body>
+</html>
